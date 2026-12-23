@@ -21,7 +21,7 @@ shadcn/ui, deployed on Vercel.
 ## Conventions
 
 - Use Server Components by default. Add `"use client"` only for state, effects or browser APIs, on the smallest component that needs it.
-- Read `process.env` in one module only, `src/lib/config.ts`. Create it with the first feature that needs configuration.
+- Read `process.env` in one module only, `src/lib/config.ts`.
 - Keep Cache Components on. A component that reads request-time or uncached data sits inside `<Suspense>`.
 - Compute or fetch a page's data at the top of its component, then return the markup.
 - Never commit credentials or confidential data. This repository is public.
